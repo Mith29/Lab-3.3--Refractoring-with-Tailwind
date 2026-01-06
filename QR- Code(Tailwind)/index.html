@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <title>Frontend Mentor | QR code component</title>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              outfit: ["Outfit", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <!-- <link rel="stylesheet" href="styles.css" /> -->
+  </head>
+  <body class="bg-slate-300 font-[outfit]" >
+    <main class="flex h-screen justify-center items-center">
+      <section class="flex flex-col gap-[24px] w-300 bg-white items-center pt-[16px] pr-[16px] pl-[16px] pb-[40px] rounded-[20px]">
+        <div class="w-full ">
+          <img class="rounded-[10px] max-w-[288px] w-full"src="images/image-qr-code.png" alt="A qr code" />
+        </div>
+        <div class="flex flex-col gap-[16px] text-center max-w-[288px] w-full">
+          <p class="text-[22px] leading-[120%] font-bold tracking-[0.2px] text-slate-900">
+            Improve your front-end skills by building projects.
+          </p>
+
+          <p class="text-[15px] leading-[140%] font-normal tracking-[0.2px] text-slate-500">
+            Scan the QR code to visit Frontend Mentor and take your coding
+            skills to the next level.
+          </p>
+        </div>
+      </section>
+    </main>
+    <!-- <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </div> -->
+  </body>
+</html>
